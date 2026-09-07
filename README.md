@@ -8,19 +8,19 @@
 </p>
 
 <p align="center">
-  <b>Full-Stack Software Engineer</b> with ~5 years of experience architecting and shipping scalable web applications, high-concurrency booking engines, modular CMS platforms, and e-commerce systems.
+  <b>Software Developer</b> with <b>7 years</b> of professional software development experience specialising in Python and full-stack application development across scalable backends, responsive SPAs, and cloud deployments.
   <br>
-  Currently pursuing an <b>MSc in IT Project Management</b> at <i>Sheffield Hallam University</i>.
+  Currently pursuing an <b>MSc in Information Technology Management</b> at <i>Sheffield Hallam University</i>.
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🔭 **Currently Building:** Production-ready microservices with **Python (Django / FastAPI)**, **TypeScript / React**, and containerized deployments on **DigitalOcean**.
-- 💼 **Industry Background:** ~5 years leading full-stack engineering, designing RESTful APIs, managing asynchronous queues (Celery/Redis), and orchestrating Nginx/Gunicorn on Linux.
-- 🎓 **Education:** Master's in IT Project Management at **Sheffield Hallam University, UK** | B.Tech in Electronics & Communication Engineering.
-- 💡 **Community & Leadership:** Founder of **Tech Cookie**, producing technical content and courses on programming, cybersecurity, and practical software engineering.
+- 🔭 **Currently Building:** High-performance systems with **Python (Django / DRF / FastAPI)**, **TypeScript / React 18**, and containerized cloud deployments on **DigitalOcean**.
+- 💼 **Industry Background:** 7 years delivering full-stack solutions, coordinating 7-developer engineering teams, owning 10+ production web applications, and orchestrating Nginx/Gunicorn on Linux.
+- 🎓 **Education:** Master's in Information Technology Management at **Sheffield Hallam University, UK** | B.Tech in Electronics & Communication Engineering.
+- 💡 **Community & Leadership:** Founder of **Tech Cookie**, creating software engineering and systems breakdown content reaching a **19K+ YouTube subscriber audience**.
 - ⚡ **Philosophy:** Clean architecture, predictable state, automated testing, and zero-downtime deployment pipelines.
 
 ---
