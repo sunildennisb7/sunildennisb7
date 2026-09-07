@@ -1,4 +1,9 @@
-# <h1 align="center">Hi there, I'm Sunil Dennis 👋</h1>
+<div align="center">
+  <a href="https://sunildennisb7.github.io">
+    <img src="https://raw.githubusercontent.com/sunildennisb7/sunildennisb7/main/avatar.png" width="140" height="140" style="border-radius: 50%; object-fit: cover; border: 3px solid #38bdf8; box-shadow: 0 4px 20px rgba(56, 189, 248, 0.4);" alt="Sunil Dennis" />
+  </a>
+  <h1>Hi there, I'm Sunil Dennis 👋</h1>
+</div>
 
 <p align="center">
   <a href="https://linkedin.com/in/sunil-dennis-7178b2155"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
