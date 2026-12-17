@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="214" viewBox="0 0 580 214">
+<defs>
+ <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111833"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+ <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#FBBF24" stop-opacity=".28"/><stop offset=".6" stop-color="#FBBF24" stop-opacity="0"/></radialGradient>
+ <linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="579" height="213" rx="18" fill="url(#b)" stroke="#FFFFFF" stroke-opacity=".09"/>
+<rect x=".5" y=".5" width="579" height="213" rx="18" fill="url(#glow)"/>
+<rect x="28" y="0" width="200" height="3" rx="1.5" fill="url(#top)"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+ <rect x="28" y="24" width="96" height="22" rx="6" fill="#FBBF24" fill-opacity=".15"/>
+ <text x="76.0" y="39.5" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FBBF24">JOB SEARCH</text>
+ <text x="28" y="74" font-size="23" font-weight="700" fill="#F1F5F9">UK Sponsor Jobs</text>
+ <text x="552" y="74" text-anchor="end" font-size="20" fill="#64748B">↗</text>
+ <g font-size="16" fill="#9AA6BA"><text x="28" y="100">Recent UK jobs with a role-level Skilled Worker</text><text x="28" y="123">sponsorship eligibility check.</text></g>
+ <g font-size="12" font-weight="600" fill="#FBBF24"><rect x="28" y="172" width="95" height="24" rx="12" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".35"/><text x="75.5" y="188.5" text-anchor="middle">JavaScript</text></g>
+</g>
+</svg>

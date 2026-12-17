@@ -1,106 +1,102 @@
-<div align="center">
-  <a href="https://sunildennisb7.github.io">
-    <img src="https://raw.githubusercontent.com/sunildennisb7/sunildennisb7/main/avatar.png" width="140" height="140" style="border-radius: 50%; object-fit: cover; border: 3px solid #38bdf8; box-shadow: 0 4px 20px rgba(56, 189, 248, 0.4);" alt="Sunil Dennis" />
-  </a>
-  <h1>Hi there, I'm Sunil Dennis 👋</h1>
-</div>
+<a href="https://sunildennisb7.github.io">
+  <img src="assets/header.svg" width="100%" alt="Sunil Dennis, Software Developer: Python and full-stack, based in Sheffield, UK" />
+</a>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sunil-dennis-7178b2155"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sunildennisb7@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://sunildennisb7.github.io"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Location-Sheffield%2C%20UK-4F46E5?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
+  <a href="https://sunildennisb7.github.io"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/sunil-dennis-7178b2155"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+  <a href="mailto:sunildennisb7@gmail.com"><img src="https://img.shields.io/badge/Email-0B1020?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email" /></a>
+  <a href="https://github.com/sunildennisb7/techcookie"><img src="https://img.shields.io/badge/Tech_Cookie-0B1020?style=for-the-badge&logo=youtube&logoColor=F87171" alt="Tech Cookie" /></a>
 </p>
+
+<br>
+
+<img src="assets/sec-about.svg" width="100%" alt="About" />
+
+I'm a **software developer with 7 years of experience** building Python and full-stack products: scalable backends, fast single-page apps and cloud deployments. I'm currently doing an **MSc in Information Technology Management at Sheffield Hallam University**.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<b>🔭 Building now</b><br>
+APIs with Django, DRF and FastAPI, frontends in React and TypeScript, containerised and deployed on DigitalOcean.
+<br><br>
+<b>💼 Background</b><br>
+Led a team of 7 developers, owned 10+ production web apps, and ran Nginx and Gunicorn on Linux.
+
+</td>
+<td width="50%" valign="top">
+
+<b>🍪 Tech Cookie</b><br>
+Founder of Tech Cookie, a channel explaining software engineering and system design to 19K+ YouTube subscribers.
+<br><br>
+<b>⚡ How I work</b><br>
+Clean architecture, predictable state, automated tests and zero-downtime deploys.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<img src="assets/sec-stack.svg" width="100%" alt="Stack" />
 
 <p align="center">
-  <b>Software Developer</b> with <b>7 years</b> of professional software development experience specialising in Python and full-stack application development across scalable backends, responsive SPAs, and cloud deployments.
-  <br>
-  Currently pursuing an <b>MSc in Information Technology Management</b> at <i>Sheffield Hallam University</i>.
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,ts,js,react,nextjs,tailwind,bootstrap&perline=10" alt="Languages and frameworks" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,sqlite,docker,nginx,ubuntu,git,githubactions&perline=10" alt="Data and DevOps" />
 </p>
 
----
+<p align="center"><sub>Also: Celery · Django Channels · React Native (Expo) · Gunicorn · DigitalOcean</sub></p>
 
-### 🚀 About Me
+<br>
 
-- 🔭 **Currently Building:** High-performance systems with **Python (Django / DRF / FastAPI)**, **TypeScript / React 18**, and containerized cloud deployments on **DigitalOcean**.
-- 💼 **Industry Background:** 7 years delivering full-stack solutions, coordinating 7-developer engineering teams, owning 10+ production web applications, and orchestrating Nginx/Gunicorn on Linux.
-- 🎓 **Education:** Master's in Information Technology Management at **Sheffield Hallam University, UK** | B.Tech in Electronics & Communication Engineering.
-- 💡 **Community & Leadership:** Founder of **Tech Cookie**, creating software engineering and systems breakdown content reaching a **19K+ YouTube subscriber audience**.
-- ⚡ **Philosophy:** Clean architecture, predictable state, automated testing, and zero-downtime deployment pipelines.
-
----
-
-### 🛠️ Tech Stack & Toolkit
-
-<div align="center">
-
-#### Backend & APIs
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django_REST-A30000?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-
-#### Frontend & UI
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React.js](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-#### Databases & Caching
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-#### Cloud, DevOps & Infrastructure
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white)
-![Linux / Ubuntu](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
-</div>
-
----
-
-### 🌟 Featured Repositories
-
-| Repository | Description | Key Tech Stack |
-| :--- | :--- | :--- |
-| 📅 [**nexus-booking-api**](https://github.com/sunildennisb7/nexus-booking-api) | Enterprise calendar scheduling & booking management platform with slot concurrency locking, asynchronous reminder workers, and JWT auth. | Python, Django REST, Celery, Redis, PostgreSQL, Docker |
-| 🧩 [**pulse-cms-builder**](https://github.com/sunildennisb7/pulse-cms-builder) | Modular headless CMS & visual drag-and-drop page builder enabling dynamic page rendering, SEO configuration, and granular RBAC. | Python, Django, React, TypeScript, Docker, Nginx |
-| 🛒 [**swift-commerce-engine**](https://github.com/sunildennisb7/swift-commerce-engine) | High-performance e-commerce catalog, cart engine, and webhook payment processor with Redis caching and sub-100ms response latency. | Python, Django/FastAPI, React, Redis, PostgreSQL, Docker |
-| 🌐 [**sunildennisb7.github.io**](https://github.com/sunildennisb7/sunildennisb7.github.io) | Production portfolio website featuring live project demos, interactive filtering, and CV download. | HTML5, Modern CSS, TypeScript, GitHub Pages |
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sunildennisb7&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9" alt="Sunil's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunildennisb7&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="48%" />
-</div>
-
-<div align="center" style="margin-top: 10px;">
-  <img src="https://streak-stats.demolab.com/?user=sunildennisb7&theme=radical&hide_border=true&background=0d1117&ring=58a6ff&fire=ff7b72&currStreakLabel=79c0ff" alt="Sunil's Streak Stats" width="97%" />
-</div>
-
----
-
-### 📬 Get in Touch
-
-- 🌐 **Portfolio Website:** [sunildennisb7.github.io](https://sunildennisb7.github.io)
-- 💼 **LinkedIn:** [linkedin.com/in/sunil-dennis-7178b2155](https://linkedin.com/in/sunil-dennis-7178b2155)
-- 📧 **Direct Email:** [sunildennisb7@gmail.com](mailto:sunildennisb7@gmail.com)
-- 📍 **Based In:** Sheffield, South Yorkshire, United Kingdom
+<img src="assets/sec-flagship.svg" width="100%" alt="Flagship platforms" />
 
 <p align="center">
-  <i>⭐ Crafted with clean architecture, containerized workflows, and modern web standards. ⭐</i>
+  <a href="https://github.com/sunildennisb7/swift-commerce-engine"><img src="assets/cards/swift-commerce-engine.svg" width="49%" alt="Swift Commerce Engine" /></a>
+  <a href="https://github.com/sunildennisb7/pulse-cms-builder"><img src="assets/cards/pulse-cms-builder.svg" width="49%" alt="Pulse CMS Builder" /></a>
+  <a href="https://github.com/sunildennisb7/nexus-booking-api"><img src="assets/cards/nexus-booking-api.svg" width="49%" alt="Nexus Booking API" /></a>
+  <a href="https://github.com/sunildennisb7/clinic-appointment-booking"><img src="assets/cards/clinic-appointment-booking.svg" width="49%" alt="Clinic Appointment Booking" /></a>
 </p>
+
+<img src="assets/sec-apps.svg" width="100%" alt="Apps and AI tools" />
+
+<p align="center">
+  <a href="https://github.com/sunildennisb7/listen-together"><img src="assets/cards/listen-together.svg" width="49%" alt="Listen Together" /></a>
+  <a href="https://github.com/sunildennisb7/chat-messenger"><img src="assets/cards/chat-messenger.svg" width="49%" alt="Chat Messenger" /></a>
+  <a href="https://github.com/sunildennisb7/linkedin-studio"><img src="assets/cards/linkedin-studio.svg" width="49%" alt="LinkedIn Studio" /></a>
+  <a href="https://github.com/sunildennisb7/uk-sponsor-jobs"><img src="assets/cards/uk-sponsor-jobs.svg" width="49%" alt="UK Sponsor Jobs" /></a>
+</p>
+
+<img src="assets/sec-tools.svg" width="100%" alt="Tools and side projects" />
+
+<p align="center">
+  <a href="https://github.com/sunildennisb7/stock-app"><img src="assets/cards/stock-app.svg" width="49%" alt="Nifty 50 Analyzer" /></a>
+  <a href="https://github.com/sunildennisb7/weather-app"><img src="assets/cards/weather-app.svg" width="49%" alt="Weather App" /></a>
+  <a href="https://github.com/sunildennisb7/network-scanner"><img src="assets/cards/network-scanner.svg" width="49%" alt="Network Scanner" /></a>
+  <a href="https://github.com/sunildennisb7/canvas-games"><img src="assets/cards/canvas-games.svg" width="49%" alt="Canvas Games" /></a>
+</p>
+
+<p align="center"><sub>Plus the <a href="https://github.com/sunildennisb7/sunildennisb7.github.io">portfolio site</a> and the <a href="https://github.com/sunildennisb7/techcookie">Tech Cookie website</a>.</sub></p>
+
+<br>
+
+<img src="assets/sec-stats.svg" width="100%" alt="Activity" />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sunildennisb7&show_icons=true&hide_border=true&border_radius=16&bg_color=0B1020&title_color=67E8F9&icon_color=A5B4FC&text_color=CBD5E1&ring_color=6366F1" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunildennisb7&layout=compact&hide_border=true&border_radius=16&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1" height="170" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sunildennisb7&hide_border=true&border_radius=16&background=0B1020&ring=6366F1&fire=22D3EE&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC&stroke=1E293B" width="85%" alt="Contribution streak" />
+</p>
+
+<br>
+
+<img src="assets/sec-contact.svg" width="100%" alt="Let's talk" />
+
+I'm open to software development roles in the UK. The quickest way to reach me is **[sunildennisb7@gmail.com](mailto:sunildennisb7@gmail.com)** or **[LinkedIn](https://linkedin.com/in/sunil-dennis-7178b2155)**. You can see more of my work at **[sunildennisb7.github.io](https://sunildennisb7.github.io)**.
+
+<p align="center"><sub>📍 Sheffield, South Yorkshire, UK</sub></p>
