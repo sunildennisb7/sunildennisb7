@@ -86,8 +86,7 @@ Clean architecture, predictable state, automated tests and zero-downtime deploys
 <img src="assets/sec-stats.svg" width="100%" alt="Activity" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sunildennisb7&show_icons=true&hide_border=true&border_radius=16&bg_color=0B1020&title_color=67E8F9&icon_color=A5B4FC&text_color=CBD5E1&ring_color=6366F1" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunildennisb7&layout=compact&hide_border=true&border_radius=16&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1" height="170" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunildennisb7&layout=compact&langs_count=8&card_width=420&hide_border=true&border_radius=16&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1" height="150" alt="Top languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=sunildennisb7&hide_border=true&border_radius=16&background=0B1020&ring=6366F1&fire=22D3EE&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC&stroke=1E293B" width="85%" alt="Contribution streak" />
